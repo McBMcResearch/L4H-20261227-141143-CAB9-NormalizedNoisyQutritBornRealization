@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "50bc01d9efa126abf31ee64a0daa56cdb93bed4a78f722a90e30c4c70faf7f50",
-      "source": {
-        "revision": "3ffa39893e247daeb5dc99dc3a9f71a44eb33979",
-        "path": "README.md",
-        "sha256": "83ef1f7a7556845b95b872ecc552e56c5c1dd8bcdbc7ce73c2f7c55936a6bac8",
-        "authors": [
-          "Sumit Rout",
-          "Some Sankar Bhattacharya",
-          "Paweł Horodecki"
-        ],
-        "locator": "Section IV.B.2, final noisy-strategy paragraph, PDF page 29",
-        "prior_credit": "Rout, Bhattacharya and Horodecki provide the original noisy-strategy claim and its five effects. Their preprint gives the unit ket on page twenty-six. Rout's doctoral thesis restates the noisy realization with that scale on its stated visibility range. The independent proof extends the verification to the closed visibility square and checks the polynomial identity and measurement-class exclusion."
-      },
       "reading": {
         "en": {
           "statement": "With the unit ket from page 26 and the five source effects, the normalized noisy state and the same trace-weighted noisy POVM on both qutrits give all entries of Table VII. The state is positive with trace one and the five effects are positive and sum to the identity throughout the closed visibility square. At every positive measurement visibility in that square the POVM is outside single-PVM postprocessing. The entrywise identity is a polynomial equality in both real parameters.",
@@ -37,7 +23,45 @@
           "title": "归一化的含噪三能级 Born 实现",
           "value": "核验归一化配方、迹与半正定条件、联合概率及测量类别。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At either zero visibility the table identity and physical validity still hold. The measurement class exclusion applies only above zero measurement visibility.",
+        "correspondence": {
+          "conclusion": "The state and effects are valid and the Born rule gives each Table VII entry. At positive measurement visibility the effects cannot be a postprocessing of one projective measurement.",
+          "correspondence": "The p. 26 unit normalization supplies the state scale. The checked identity uses the noisy family named in the opening sentence of the p. 29 paragraph. The literal later display with an unnormalized ket is disclosed.",
+          "definitions": "The accepted state and effect formulas use the six signed amplitudes and all five source effects. A single PVM is followed by the same stochastic processing.",
+          "hypotheses": "Both physical visibility parameters range over the closed unit interval. The exclusion of single-PVM postprocessing has positive measurement visibility.",
+          "reviewer": "site-review-OgJe5HyegtJsEejx_JHlFUsclhGYMP8AwVnrW1z_AJY",
+          "scope": "The normalized source experiment, with explicitly documented correction and closed-square validity.",
+          "source_statement": "The intended normalized Born realization for the Table VII family in the final paragraph of Section IV.B.2."
+        },
+        "dependencies": "Section IV.A.2 for the unit ket, Theorem 13 for the five rays, Definition 1 for single-PVM processing and Table VII for the entrywise conclusion.",
+        "domains": "Complex qutrit and two-qutrit matrices, five observed effects, and real state and measurement visibilities.",
+        "evidence": {
+          "audit_sha256": "d5932ebb0a7cde0298169d1bcfac9057dc5bef06769e5769418738a943ec8dd1",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ff77be9adca7241986fe79c717e8147a24eda30aef994a16248efd1682461b6f"
+        },
+        "nonvacuity": "At both visibilities one the normalized state and identical effects give the independently transcribed Equation 38 table.",
+        "preparer": "site-publication-3ffa39893e247daeb5dc99dc3a9f71a44eb33979",
+        "reviewer": "site-review-OgJe5HyegtJsEejx_JHlFUsclhGYMP8AwVnrW1z_AJY",
+        "source_sha256": "83ef1f7a7556845b95b872ecc552e56c5c1dd8bcdbc7ce73c2f7c55936a6bac8",
+        "target_digest": "50bc01d9efa126abf31ee64a0daa56cdb93bed4a78f722a90e30c4c70faf7f50"
+      },
+      "source": {
+        "authors": [
+          "Sumit Rout",
+          "Some Sankar Bhattacharya",
+          "Paweł Horodecki"
+        ],
+        "locator": "Section IV.B.2, final noisy-strategy paragraph, PDF page 29",
+        "path": "README.md",
+        "prior_credit": "Rout, Bhattacharya and Horodecki provide the original noisy-strategy claim and its five effects. Their preprint gives the unit ket on page twenty-six. Rout's doctoral thesis restates the noisy realization with that scale on its stated visibility range. The independent proof extends the verification to the closed visibility square and checks the polynomial identity and measurement-class exclusion.",
+        "revision": "3ffa39893e247daeb5dc99dc3a9f71a44eb33979",
+        "sha256": "83ef1f7a7556845b95b872ecc552e56c5c1dd8bcdbc7ce73c2f7c55936a6bac8"
+      },
+      "state": "ready",
+      "target_digest": "50bc01d9efa126abf31ee64a0daa56cdb93bed4a78f722a90e30c4c70faf7f50"
     }
   }
 }
