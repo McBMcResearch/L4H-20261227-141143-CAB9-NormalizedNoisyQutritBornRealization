@@ -9,5 +9,35 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-141143-CAB9-NormalizedNoisyQutritBornRealization",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "50bc01d9efa126abf31ee64a0daa56cdb93bed4a78f722a90e30c4c70faf7f50",
+      "source": {
+        "revision": "3ffa39893e247daeb5dc99dc3a9f71a44eb33979",
+        "path": "README.md",
+        "sha256": "83ef1f7a7556845b95b872ecc552e56c5c1dd8bcdbc7ce73c2f7c55936a6bac8",
+        "authors": [
+          "Sumit Rout",
+          "Some Sankar Bhattacharya",
+          "Paweł Horodecki"
+        ],
+        "locator": "Section IV.B.2, final noisy-strategy paragraph, PDF page 29",
+        "prior_credit": "Rout, Bhattacharya and Horodecki provide the original noisy-strategy claim and its five effects. Their preprint gives the unit ket on page twenty-six. Rout's doctoral thesis restates the noisy realization with that scale on its stated visibility range. The independent proof extends the verification to the closed visibility square and checks the polynomial identity and measurement-class exclusion."
+      },
+      "reading": {
+        "en": {
+          "statement": "With the unit ket from page 26 and the five source effects, the normalized noisy state and the same trace-weighted noisy POVM on both qutrits give all entries of Table VII. The state is positive with trace one and the five effects are positive and sum to the identity throughout the closed visibility square. At every positive measurement visibility in that square the POVM is outside single-PVM postprocessing. The entrywise identity is a polynomial equality in both real parameters.",
+          "title": "Normalized noisy qutrit Born realization",
+          "value": "Check the corrected normalized recipe, the trace and positivity conditions, the joint probabilities, and the measurement class."
+        },
+        "zh": {
+          "statement": "用第 26 页的单位态矢量和原文五个效应构造归一化含噪态，并在两方施用相同的迹加权含噪 POVM，可得到表 VII 的全部条目。在闭可见度方形内，态为半正定且迹为一，五个效应为半正定且总和为单位阵。该方形内测量可见度为正时，POVM 不能由单一投影测量后处理得到。 逐项等式作为两个实参数的多项式恒等式成立。",
+          "title": "归一化的含噪三能级 Born 实现",
+          "value": "核验归一化配方、迹与半正定条件、联合概率及测量类别。"
+        }
+      }
+    }
+  }
 }
