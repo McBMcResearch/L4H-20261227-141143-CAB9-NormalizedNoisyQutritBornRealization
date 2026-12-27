@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At zero state visibility the state is maximally mixed. At zero measurement visibility all effects are scalar matrices and the nonprojectivity conclusion does not apply.",
+      "clause": "noisy-born-family",
+      "conclusion": "The corrected normalized Born traces equal all twenty-five Table VII entries as polynomials. The commutator of outcomes 1 and 3 has an entry equal to one eighth of the squared measurement visibility, excluding one-PVM postprocessing at positive measurement visibility.",
+      "definitions": "Six signed amplitudes are normalized by the reciprocal square root of six, with projector multiplier one sixth. The white state is the identity divided by nine and the measurement noise scales the identity by the original effect trace divided by three.",
+      "dependencies": "The proof uses the normalized amplitude on PDF page 26, the effect rays in Theorem 13, the noisy recipe and Table VII. The thesis displays the repaired model, and the commutator and full polynomial expansion are independent checks.",
+      "hypotheses": "For parameters in [0,1] both constructions are convex mixtures of positive operators. The unnormalized signed vector has squared norm six and the five original effects sum to identity.",
+      "nonvacuity": "The underlying normalized state and five effects can be written explicitly, including the zero and unit visibilities, and the computation verifies exact traces and positivity conditions.",
+      "quantifiers": "All ordered outcome pairs are included. State and POVM constraints range over the closed square, and the exclusion of single-PVM postprocessing uses strictly positive measurement visibility.",
+      "scope_and_credit": "The original noisy recipe is credited at PDF page twenty-nine. The normalized ket is credited at page twenty-six and corroborated in Rout's thesis. The stronger closed-square statement is supported by the independent verification.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ff77be9adca7241986fe79c717e8147a24eda30aef994a16248efd1682461b6f",
+  "repository": "lean4human/L4H-20261227-141143-CAB9-NormalizedNoisyQutritBornRealization",
+  "reviewer_operation": "site-review-OgJe5HyegtJsEejx_JHlFUsclhGYMP8AwVnrW1z_AJY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "All ordered outcome pairs are included. State and POVM constraints range over the closed square, and the exclusion of single-PVM postprocessing uses strictly positive measurement visibility. Six signed amplitudes are normalized by the reciprocal square root of six, with projector multiplier one sixth. The white state is the identity divided by nine and the measurement noise scales the identity by the original effect trace divided by three. For parameters in [0,1] both constructions are convex mixtures of positive operators. The unnormalized signed vector has squared norm six and the five original effects sum to identity. The corrected normalized Born traces equal all twenty-five Table VII entries as polynomials. The commutator of outcomes 1 and 3 has an entry equal to one eighth of the squared measurement visibility, excluding one-PVM postprocessing at positive measurement visibility. At zero state visibility the state is maximally mixed. At zero measurement visibility all effects are scalar matrices and the nonprojectivity conclusion does not apply. The underlying normalized state and five effects can be written explicitly, including the zero and unit visibilities, and the computation verifies exact traces and positivity conditions. The proof uses the normalized amplitude on PDF page 26, the effect rays in Theorem 13, the noisy recipe and Table VII. The thesis displays the repaired model, and the commutator and full polynomial expansion are independent checks. The typed source attribution must account for the literal one-sixth misprint on pages 28–29 and for the independent extension. The closed-square and all-real polynomial statements are checked consequences of the corrected model. The revised origin and citations support the original noisy setup and normalization, while the independent proof supplies the complete corrected closed-square target.",
+  "source_digest": "83ef1f7a7556845b95b872ecc552e56c5c1dd8bcdbc7ce73c2f7c55936a6bac8",
+  "target_id": "proposition"
+}
